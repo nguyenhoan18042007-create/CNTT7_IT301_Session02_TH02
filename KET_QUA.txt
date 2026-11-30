@@ -1,0 +1,8 @@
+ĐẠT      | tổng đầu sách, số cuốn, giá trị tồn
+ĐẠT      | tìm sách theo mã
+ĐẠT      | nhập thêm cho sách đã có
+ĐẠT      | thêm đầu sách mới và dữ liệu sai
+ĐẠT      | bán sách và các lỗi khi bán
+ĐẠT      | top sách tồn nhiều nhất, không đổi thứ tự kho
+ĐẠT      | chạy thử main.py với các thao tác mẫu
+Kết quả: 7/7 mục đạt
